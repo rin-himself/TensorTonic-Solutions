@@ -17,10 +17,3 @@ def train_logistic_regression(X: np.ndarray, y: np.ndarray, lr: float = 0.1, ste
         b -= lr * db
     return w, b
     
-
-        
-        
-    
-    
-    
-    pass
