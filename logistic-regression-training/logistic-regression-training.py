@@ -1,6 +1,4 @@
 import numpy as np
-w = 0
-b = 0.0
 def _sigmoid(z: np.ndarray) -> np.ndarray:
     return np.where(z >= 0, 1/(1+np.exp(-z)), np.exp(z)/(1+np.exp(z)))   
 
